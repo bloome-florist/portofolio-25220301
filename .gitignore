@@ -1,0 +1,7 @@
+Git/
+*.exe
+*.ps1
+*.dat
+*.msg
+ReleaseNotes.html
+LICENSE.txt

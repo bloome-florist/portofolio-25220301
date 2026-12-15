@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog Produk UMKM - Bloome Florist</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- 1. NAVBAR RESPONSIF -->
+  <nav id="beranda" class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#beranda">Bloome Florist</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavigasi" aria-controls="menuNavigasi" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuNavigasi">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="#beranda">Beranda</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#produk">Produk</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#kontak">Kontak</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <!-- 2. GRID PRODUK (4 KARTU) -->
+    <section id="produk" class="mb-5">
+      <div class="text-center mb-4">
+        <h1 class="h3 fw-bold mb-1">Katalog Rangkaian Bunga</h1>
+        <p class="text-muted mb-0">Pilihan buket dan rangkaian segar untuk berbagai momen spesial</p>
+      </div>
+
+      <div class="row g-3">
+        <!-- Kartu 1 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="images/bunga.jpg" class="card-img-top" alt="Buket Mawar Klasik" style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success align-self-start mb-2">Rp 125.000</span>
+              <h2 class="h6 card-title fw-bold">Buket Mawar Klasik</h2>
+              <p class="card-text text-muted small flex-grow-1">Rangkaian bunga segar dengan wrapping elegan untuk hadiah ulang tahun atau ucapan selamat.</p>
+              <button type="button" class="btn btn-primary w-100 mt-2" data-bs-toggle="modal" data-bs-target="#modalOrder">
+                Beli Sekarang
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kartu 2 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="images/bunga-kuning.jpg" class="card-img-top" alt="Sunbeam Yellow Bouquet" style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success align-self-start mb-2">Rp 140.000</span>
+              <h2 class="h6 card-title fw-bold">Sunbeam Yellow Bouquet</h2>
+              <p class="card-text text-muted small flex-grow-1">Nuansa kuning cerah yang hangat untuk menyemangati hari orang terdekat.</p>
+              <button type="button" class="btn btn-primary w-100 mt-2" data-bs-toggle="modal" data-bs-target="#modalOrder">
+                Beli Sekarang
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kartu 3 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="images/tulip.jpg" class="card-img-top" alt="Tulip Spring Arrangement" style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+                    <span class="badge text-bg-success align-self-start mb-2">Rp 165.000</span>
+              <h2 class="h6 card-title fw-bold">Tulip Spring Arrangement</h2>
+              <p class="card-text text-muted small flex-grow-1">Tampilan minimalis dan manis yang cocok untuk wisuda, anniversary, maupun kejutan.</p>
+              <button type="button" class="btn btn-primary w-100 mt-2" data-bs-toggle="modal" data-bs-target="#modalOrder">
+                Beli Sekarang
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kartu 4 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0">
+            <img src="images/photo.jpg" class="card-img-top" alt="Bloome Signature Box" style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-success align-self-start mb-2">Rp 185.000</span>
+              <h2 class="h6 card-title fw-bold">Bloome Signature Box</h2>
+              <p class="card-text text-muted small flex-grow-1">Rangkaian eksklusif lengkap dengan kartu ucapan personal sesuai request pemesan.</p>
+              <button type="button" class="btn btn-primary w-100 mt-2" data-bs-toggle="modal" data-bs-target="#modalOrder">
+                Beli Sekarang
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INFORMASI TOKO (GRID ASIMETRIS + ACCORDION FAQ) -->
+    <section id="kontak" class="bg-white p-4 rounded-3 border shadow-sm">
+      <div class="row g-4 align-items-start">
+        <!-- Kolom Kiri: Info Kontak (col-lg-5) -->
+        <div class="col-12 col-lg-5">
+          <h2 class="h4 fw-bold mb-2">Informasi &amp; Kontak Toko</h2>
+          <p class="text-muted small">Hubungi kami untuk pemesanan custom, request warna bunga, atau pengiriman di hari yang sama.</p>
+          <ul class="list-unstyled small mb-0">
+            <li class="mb-2"><strong>Nama Toko:</strong> Bloome Florist</li>
+            <li class="mb-2"><strong>Jam Operasional:</strong> Senin – Minggu, 09.00 – 20.00 WIB</li>
+            <li class="mb-2"><strong>WhatsApp / Telepon:</strong> 0831-1209-5761</li>
+            <li><strong>Email:</strong> halo@bloemeflorist.id</li>
+          </ul>
+        </div>
+
+        <!-- Kolom Kanan: Accordion FAQ (col-lg-7) -->
+        <div class="col-12 col-lg-7">
+          <h2 class="h4 fw-bold mb-3">Pertanyaan Umum (FAQ)</h2>
+          <div class="accordion" id="accordionFaq">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                  Bagaimana cara memesan rangkaian bunga?
+                </button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                <div class="accordion-body small">
+                  Pilih produk yang diinginkan, klik tombol <strong>Beli Sekarang</strong>, lalu ikuti petunjuk order yang muncul pada jendela modal.
+                </div>
+              </div>
+              </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                  Apakah bisa request tulisan kartu ucapan?
+                </button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                <div class="accordion-body small">
+                  Bisa. Sertakan isi pesan kartu ucapan saat menghubungi admin sebelum pesanan diproses.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                  Apakah tersedia pengiriman pada hari yang sama?
+                </button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                <div class="accordion-body small">
+                  Tersedia untuk stok reguler selama jam operasional berlangsung, menyesuaikan antrean dan jarak pengiriman.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 4. MODAL INTERAKTIF PETUNJUK ORDER -->
+  <div class="modal fade" id="modalOrder" tabindex="-1" aria-labelledby="modalOrderLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5 fw-bold" id="modalOrderLabel">Petunjuk Order</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body small">
+          <ol class="mb-0">
+            <li class="mb-2">Catat nama produk serta varian atau warna bunga yang kamu pilih.</li>
+            <li class="mb-2">Hubungi admin melalui WhatsApp atau kontak yang tertera di bagian <strong>Kontak</strong>.</li>
+            <li class="mb-2">Kirimkan detail alamat tujuan, waktu pengiriman, dan teks kartu ucapan (jika ada).</li>
+            <li>Lakukan pembayaran sesuai konfirmasi admin agar pesanan segera dirangkai dan dikirim.</li>
+          </ol>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+          <a href="#kontak" class="btn btn-primary" data-bs-dismiss="modal">Lihat Kontak</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
